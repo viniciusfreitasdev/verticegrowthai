@@ -84,7 +84,7 @@ export default function Services() {
             </div>
           ))}
         </div>
-        <p className="text-text-muted max-w-[560px] mt-8 reveal">
+        <p className="text-text-muted mt-8 reveal">
           <strong className="text-text">A Vértice On é ideal para:</strong> clínicas médicas e estéticas, empresas de serviços, negócios locais em crescimento, empresas que já investem em marketing e empresas que querem escalar com processos. Se sua empresa quer crescer com estrutura, nós podemos ajudar.
         </p>
       </div>

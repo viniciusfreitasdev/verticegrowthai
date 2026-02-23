@@ -4,6 +4,7 @@ const results = [
   'Reduzir trabalho manual',
   'Escalar vendas com previsibilidade',
   'Tomar decisões com dados',
+  'Integrar equipes e ferramentas',
 ]
 
 const CheckIcon = () => (

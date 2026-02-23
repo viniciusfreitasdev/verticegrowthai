@@ -25,8 +25,8 @@ export default function Problem() {
               key={i}
               className={`aspect-square flex flex-col items-center justify-center gap-1.5 p-3 bg-bg-elevated border border-border rounded-card text-text-muted text-center reveal ${i > 0 ? `reveal-delay-${i}` : ''}`}
             >
-              <Icon className="w-6 h-6 text-accent flex-shrink-0" strokeWidth={1.5} aria-hidden />
-              <span className="text-xs leading-tight">{text}</span>
+              <Icon className="w-7 h-7 text-amber-400 flex-shrink-0" strokeWidth={1.5} aria-hidden />
+              <span className="text-sm leading-tight">{text}</span>
             </li>
           ))}
         </ul>
